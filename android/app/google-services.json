@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "873627697955",
+    "project_id": "shift-management-project-b61ed",
+    "storage_bucket": "shift-management-project-b61ed.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:873627697955:android:567c8d64224bf3c7c3c296",
+        "android_client_info": {
+          "package_name": "com.example.shift_management_project"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANsAmX3zlpHREY4n7peQFY2p5pOITubq4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
